@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <test name="Regression Test">
+        <classes>
+            <class name="com.qa.runner.Login_Runner" />
+            <class name="com.qa.runner.Assigning_the_product_Runner" />
+            <class name="com.qa.runner.InProgress_Runner" />
+            <class name="com.qa.runner.Capture_Runner" />
+            <class name="com.qa.runner.Capture_progress_Runner" />
+            <class name="com.qa.runner.Resolving_the_issues_Runner" />
+            <class name="com.qa.runner.Ready_for_QA_Runner" />
+            <class name="com.qa.runner.Ready_for_QA_InProgress" />
+            <class name="com.qa.runner.Assing_Ready_for_QC_Runner_Class" />
+            <class name="com.qa.runner.QC_Complete_Runner" />
+        </classes>
+    </test>
+
+</suite>
